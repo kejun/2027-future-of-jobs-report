@@ -1,19 +1,20 @@
 # 2027 年未来就业报告
 
-占位页面，内容筹备中。
+世界经济论坛《2027 年未来就业报告》的多页中文阅读版。正文提供中英对照和原版 PDF 页码，图表可放大并下载为 SVG。
 
-## 线上地址
+[打开中文网页版](https://kejun.github.io/2027-future-of-jobs-report/)
 
-https://kejun.github.io/2027-future-of-jobs-report/
+## 内容
 
-## 结构
+| 路径 | 用途 |
+| --- | --- |
+| `index.html` | 首页与全文目录 |
+| `read/` | 章节、注释、方法与 109 份数据概况 |
+| `figures.html` | 编号图表索引 |
+| `atlas.html` | 经济体、地区、行业与行业集群索引 |
+| `publication.html` | 原报告出版信息、来源与译本说明 |
+| `assets/` | 高清图表、移动端预览图、原版 PDF、样式和阅读器脚本 |
 
-| 文件 | 用途 |
-|------|------|
-| `index.html` | 页面本体（手写 HTML，无构建步骤） |
-| `.nojekyll` | 跳过 Jekyll 处理 |
-| `README.md` | 本文件 |
+## 发布
 
-## 更新方式
-
-直接编辑 `index.html`，commit 并 push 到 `main`，GitHub Pages 会自动重新构建（约 1 分钟）。
+GitHub Pages 从 `main` 分支的根目录发布。推送静态文件即可更新网站；仓库根目录的 `.nojekyll` 用于跳过 Jekyll 处理。
